@@ -1,6 +1,5 @@
 # Welcome to the avengers wiki!
 
-1. [Información](Contact)
 
 Hola mundo
 
